@@ -1,0 +1,15 @@
+ .form_space{
+  margin: auto;
+  width: 25%;
+  font-family: 'Times New Roman', Times, serif;
+  border: 1px rgb(154, 152, 152) solid;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: rgb(255, 255, 255);
+  padding-top: 50px;
+} 
+.main_div{
+    height: 600px;
+    background-color: rgba(119, 136, 153, 0.611);
+  }
+ 
